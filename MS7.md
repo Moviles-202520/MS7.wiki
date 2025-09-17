@@ -1,11 +1,6 @@
 ### 1.
 ### How do smart features help me to generate value?
 
-**Community-Driven Rating Aggregation System**
-
-Intelligently averages user ratings on reliability getting an average score based on all the ratings a new has received.
-
-Value generated: Creates a credibility index that's more trustworthy than imposed ratings from platforms or different newspapers or accounts in social media.
 
 **User-Generated Quality Indicators**
 
