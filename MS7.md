@@ -27,17 +27,17 @@ CAS features use sensors and user context to adapt automatically, making our new
 
 Examples of CAS Features and Value:
 
-Offline Context Detection (Connectivity & Storage): Pre-loads top-rated articles when internet drops.
+**Offline Context Detection (Connectivity & Storage):** Pre-loads top-rated articles when internet drops.
 Value: Gives users access to trusted info anywhere, increasing reliability and loyalty.
 
-Location- & Interest-Based Notifications (GPS & Profile): Alerts users to nearby or relevant events with verified articles.
+**Location- & Interest-Based Notifications (GPS & Profile):** Alerts users to nearby or relevant events with verified articles.
 Value: Delivers hyper-relevant, unbiased information, fighting echo chambers.
 
-Adaptive UI (Light Sensor & Clock): Switches to dark mode at night or in low light.
+**Adaptive UI (Light Sensor & Clock):** Switches to dark mode at night or in low light.
 Value: Reduces eye strain, encouraging more thoughtful reading and better community ratings.
 
-Adaptive Credibility System (User Activity): Learns user bias patterns and gently exposes them to diverse, high-quality perspectives.
+**Adaptive Credibility System (User Activity):** Learns user bias patterns and gently exposes them to diverse, high-quality perspectives.
 Value: Helps reduce polarization without forcing a viewpoint.
 
-Proactive Brigading Protection (Network & Activity Analysis): Detects coordinated manipulation attempts.
+**Proactive Brigading Protection (Network & Activity Analysis):** Detects coordinated manipulation attempts.
 Value: Preserves trust in community ratings, strengthening the platform’s credibility.
