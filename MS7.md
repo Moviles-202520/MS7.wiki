@@ -1,4 +1,4 @@
-### 1. 
+### 1. Questions
 * How do smart features help me to generate value?
 
 1. **User-Generated Quality Indicators**
@@ -16,17 +16,19 @@ Value generated: Creates a self-improving verification ecosystem that gets more 
 * How do the CAS features help me generate value?
 CAS features use sensors and user context to adapt automatically, making our news-verification app proactive, personalized, and always available—solving problems static interfaces cannot.
 Examples of CAS Features and Value:
-**Offline Context Detection (Connectivity & Storage):** Pre-loads top-rated articles when internet drops.
+1. **Offline Context Detection (Connectivity & Storage):** Pre-loads top-rated articles when internet drops.
 Value: Gives users access to trusted info anywhere, increasing reliability and loyalty.
 
-**Location- & Interest-Based Notifications (GPS & Profile):** Alerts users to nearby or relevant events with verified articles.
+2. **Location- & Interest-Based Notifications (GPS & Profile):** Alerts users to nearby or relevant events with verified articles.
 Value: Delivers hyper-relevant, unbiased information, fighting echo chambers.
 
-**Adaptive UI (Light Sensor & Clock):** Switches to dark mode at night or in low light.
+3. **Adaptive UI (Light Sensor & Clock):** Switches to dark mode at night or in low light.
 Value: Reduces eye strain, encouraging more thoughtful reading and better community ratings.
 
-**Adaptive Credibility System (User Activity):** Learns user bias patterns and gently exposes them to diverse, high-quality perspectives.
+4. **Adaptive Credibility System (User Activity):** Learns user bias patterns and gently exposes them to diverse, high-quality perspectives.
 Value: Helps reduce polarization without forcing a viewpoint.
 
-**Proactive Brigading Protection (Network & Activity Analysis):** Detects coordinated manipulation attempts.
+5. **Proactive Brigading Protection (Network & Activity Analysis):** Detects coordinated manipulation attempts.
 Value: Preserves trust in community ratings, strengthening the platform’s credibility.
+
+### 2. Screenshots of the views generated:
