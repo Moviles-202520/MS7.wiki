@@ -14,6 +14,7 @@ Intelligent processing of user comments and ratings to build comprehensive artic
 Value generated: Creates a self-improving verification ecosystem that gets more accurate with more users.
 
 **How do the CAS features help me generate value?**
+
 CAS features use sensors and user context to adapt automatically, making our news-verification app proactive, personalized, and always available—solving problems static interfaces cannot.
 Examples of CAS Features and Value:
 1. Offline Context Detection (Connectivity & Storage): Pre-loads top-rated articles when internet drops.
