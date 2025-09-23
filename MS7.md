@@ -1,32 +1,21 @@
-### 1.
-### How do smart features help me to generate value?
+### 1. 
+* How do smart features help me to generate value?
 
+1. **User-Generated Quality Indicators**
+Smart algorithm that processes community feedback to flag articles with clear warnings.
+Value generated: Provides instant credibility assessment based on collective wisdom rather than editorial bias.
 
-**User-Generated Quality Indicators**
+2. **Analytics Engine for User Behavior**
+Tracks and analyzes user rating patterns, engagement, and verification behaviors.
+Value generated: Generates valuable insights about public perception that can be sold to news organizations and researchers.
 
-Smart algorithm that processes community feedback to flag articles with clear warnings
+3. **Community Verification System**
+Intelligent processing of user comments and ratings to build comprehensive article assessments.
+Value generated: Creates a self-improving verification ecosystem that gets more accurate with more users.
 
-Value generated: Provides instant credibility assessment based on collective wisdom rather than editorial bias
-
-
-**Analytics Engine for User Behavior**
-
-Tracks and analyzes user rating patterns, engagement, and verification behaviors
-
-Value generated: Generates valuable insights about public perception that can be sold to news organizations and researchers
-
-**Community Verification System**
-
-Intelligent processing of user comments and ratings to build comprehensive article assessments
-
-Value generated: Creates a self-improving verification ecosystem that gets more accurate with more users
-
-### How do the CAS features help me generate value?
-
+* How do the CAS features help me generate value?
 CAS features use sensors and user context to adapt automatically, making our news-verification app proactive, personalized, and always available—solving problems static interfaces cannot.
-
 Examples of CAS Features and Value:
-
 **Offline Context Detection (Connectivity & Storage):** Pre-loads top-rated articles when internet drops.
 Value: Gives users access to trusted info anywhere, increasing reliability and loyalty.
 
