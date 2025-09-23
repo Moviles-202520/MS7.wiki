@@ -41,4 +41,4 @@ Value: Preserves trust in community ratings, strengthening the platform’s cred
 
 ![Sin título](https://github.com/user-attachments/assets/cf7f9619-2e67-4289-84ff-037edae569d4)
 
-![Sin título](https://github.com/user-attachments/assets/7e983f58-47e1-4c52-9122-6b5d04a9c73c)
+![Sin título](https://github.com/user-attachments/assets/36b1465f-2984-46c0-85d9-55798e5629ec)
