@@ -35,7 +35,8 @@ Value: Preserves trust in community ratings, strengthening the platform’s cred
 ### 2. Screenshots of the views generated:
 
 
-Milton Mesa:
+* Milton Mesa:
+
 ![Sin título](https://github.com/user-attachments/assets/c6277f74-6e39-4e32-b56e-bb04fcc9bb0c)
 
 ![Sin título](https://github.com/user-attachments/assets/cf7f9619-2e67-4289-84ff-037edae569d4)
